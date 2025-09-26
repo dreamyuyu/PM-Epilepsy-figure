@@ -1,0 +1,51 @@
+pathway,Astrocytes-cell,Endothelial-cell,,Excitatory-cell,Inhibitory-cell,Microglial-cell,Oligodendrocyte-progenitor-cell,Oligodendrocytes-cell,T-cell
+Adipogenesis,2,2,,0,2,2,0,2,2
+Allograft rejection,0,2,,0,0,2,0,0,2
+Androgen response,0,2,,0,0,2,0,2,0
+Angiogenesis,0,2,,0,0,0,0,0,0
+Apical junction,0,2,,0,0,0,0,2,0
+Apical surface,0,0,,0,0,0,0,0,0
+Apoptosis,2,2,,0,0,2,0,0,2
+Bile acid metabolism,0,2,,0,0,0,0,0,0
+Cholesterol homeostasis,0,2,,0,0,0,0,2,0
+Coagulation,0,2,,0,0,2,0,0,0
+Complement,2,2,,0,0,2,2,2,0
+Dna repair,0,2,,0,0,2,0,0,2
+E2f targets,0,2,,0,0,2,0,2,2
+Epithelial mesenchymal transition,2,2,,0,0,0,2,0,0
+Estrogen response early,2,2,,0,0,0,0,0,2
+Estrogen response late,2,2,,0,0,0,0,0,2
+Fatty acid metabolism,0,2,,0,0,0,0,2,2
+G2m checkpoint,0,2,,0,0,2,2,2,2
+Glycolysis,0,2,,0,2,2,0,0,2
+Hedgehog signaling,0,0,,0,0,0,0,0,0
+Heme metabolism,0,2,,0,0,2,0,2,2
+Hypoxia,2,2,,0,0,2,0,0,2
+Il2 stat5 signaling,0,2,,0,0,2,0,0,2
+Il6 jak stat3 signaling,0,2,,0,0,2,0,0,0
+Inflammatory response,0,2,,0,0,2,0,0,2
+Interferon alpha response,2,2,,0,0,2,0,0,0
+Interferon gamma response,2,2,,0,0,2,2,0,2
+Kras signaling dn,0,0,,0,0,0,0,0,0
+Kras signaling up,0,2,,0,0,2,2,0,2
+Mitotic spindle,0,2,,0,0,2,0,2,2
+Mtorc1 signaling,2,2,,2,2,2,2,2,2
+Myc targets v1,0,2,,2,2,2,2,2,2
+Myc targets v2,0,0,,0,0,0,0,0,0
+Myogenesis,2,2,,0,0,0,0,0,0
+Notch signaling,0,2,,0,0,0,0,0,0
+Oxidative phosphorylation,2,2,,2,2,2,2,2,2
+P53 pathway,2,2,,0,0,2,2,0,2
+Pancreas beta cells,0,0,,0,0,0,0,0,0
+Peroxisome,0,2,,0,0,0,0,0,0
+Pi3k akt mtor signaling,0,2,,0,0,2,0,0,2
+Protein secretion,0,2,,0,2,2,0,2,0
+Reactive oxygen species pathway,0,2,,0,0,0,0,0,0
+Spermatogenesis,0,0,,0,0,0,0,0,0
+Tgf beta signaling,0,2,,0,0,0,0,0,0
+Tnfa signaling via nfkb,2,2,,0,0,2,2,0,2
+Unfolded protein response,0,2,,0,2,2,0,0,0
+Uv response dn,0,2,,0,2,0,0,2,0
+Uv response up,2,2,,0,2,0,0,2,2
+Wnt beta catenin signaling,0,0,,0,0,0,0,0,0
+Xenobiotic metabolism,0,2,,0,0,2,0,0,0
